@@ -1,0 +1,15 @@
+name: titanic_analyzer
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - pillow
+  - pip
+  - pip:
+      - configparser
